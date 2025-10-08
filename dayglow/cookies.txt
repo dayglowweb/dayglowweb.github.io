@@ -1,0 +1,6 @@
+# HTTrack Website Copier Cookie File
+# This file format is compatible with Netscape cookies
+www.dayglow.com.hk	TRUE	/	FALSE	1999999999	ssr-caching	cache#desc=hit#varnish=hit_miss#dc#desc=fastly_uw2-pub-1_g
+www.dayglow.com.hk	TRUE	/	FALSE	1999999999	XSRF-TOKEN	1759884574|xSB52m8tOSbA
+www.dayglow.com.hk	TRUE	/	FALSE	1999999999	SameSite	None
+
